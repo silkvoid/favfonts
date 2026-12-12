@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'Neulis Neue';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('favfonts/neulis-neue.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Neulis Neue';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('favfonts/neulis-neue-italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Neulis Neue';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('favfonts/neulis-neue-bold.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Neulis Neue';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('favfonts/neulis-neue-bold-italic.woff2') format('woff2');
+}
